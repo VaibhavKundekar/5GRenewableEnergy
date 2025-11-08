@@ -1,0 +1,7 @@
+# robots.txt — basic policy
+# Allow all crawlers. Modify as needed.
+User-agent: *
+Allow: /
+
+# Point to the sitemap (replace example.com with your domain)
+Sitemap: https://example.com/sitemap.xml
